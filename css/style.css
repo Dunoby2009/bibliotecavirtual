@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fa;
+  margin: 40px;
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+h2 {
+  margin-top: 30px;
+  color: #34495e;
+}
+
+ul {
+  background: rgb(255, 255, 255);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+li {
+  margin-bottom: 8px;
+}
